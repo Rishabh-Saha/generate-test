@@ -1,0 +1,25 @@
+{
+  "name": "generate-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rishabh-Saha/generate-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Rishabh-Saha/generate-test/issues"
+  },
+  "homepage": "https://github.com/Rishabh-Saha/generate-test#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3"
+  },
+  "dependencies": {
+    "@playwright/cli": "^0.1.1"
+  }
+}
